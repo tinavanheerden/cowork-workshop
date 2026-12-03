@@ -30,6 +30,10 @@ Keep chapter HTML trusted and maintained by the site author; it is not an untrus
 
 All site links and assets are relative or hash-based, so repository-name subpaths on GitHub Pages work without configuration. Google Fonts is an optional external request; system sans-serif fonts provide an offline fallback. No analytics, backend, or external AI calls are used.
 
+## Branding
+
+The supplied Dynamics 365 finance and operations glass logo is used in the header and as the basis for the browser and Apple touch icons in `site/assets`. The original artwork is unchanged; web variants are resized with transparent padding to preserve its proportions. The light theme uses its purple, lavender, and indigo palette, with shared color tokens in `site/styles.css`. Amber is reserved for warnings and suggested alternative first moves.
+
 ## GitHub Pages
 
 - Repository: https://github.com/tinavanheerden/cowork-workshop
