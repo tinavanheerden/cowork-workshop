@@ -1,4 +1,4 @@
-# Getting Started with Cowork Use Cases
+# Cowork and Dynamics 365 Finance and operations
 
 A light, responsive, dependency-free workshop site for GitHub Pages, focused on ERP use cases for finance and operations in Dynamics 365.
 
@@ -17,22 +17,22 @@ There is no dependency installation or build step.
 
 - Two activity tiles and a chapter-based reader with previous/next navigation.
 - Activity 1 includes all three exercise steps and both example hints from the supplied workshop document.
-- Editable answers and manually completed chapter progress are saved in local browser storage, not sent to a server. Avoid sensitive content on shared devices. Reset deletes the workshop's saved answers and progress; download exports a plain-text copy.
+- Editable answers, scenario prompts, and manually completed chapter progress for both activities are saved in local browser storage, not sent to a server. Avoid sensitive content on shared devices. Reset deletes both activities' saved answers and progress; download exports a plain-text copy of their answers and notes.
 - The suitability check stops at the first "no" and suggests the source document's better first move. Changing an earlier answer clears later answers.
-- Activity 2, **Get Started Inside Cowork**, is explicitly a placeholder.
+- Activity 2, **Get Started Inside Cowork**, covers web or desktop access, optional workshop tenant sign-in and MFA, the Dynamics 365 ERP apps plugin and Finance & Operations connector, a read-only purchase-order test prompt, prompt best practices, and scenario practice based on Activity 1. Workshop users confirm their assigned environment with their facilitator; own-environment users substitute their own vendor and legal entity. Guidance is condensed from [Microsoft Learn](https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/fin-ops/copilot/use-copilot-cowork-erp).
 - The source document refers to an Activity 2 scoring exercise. That reference is adapted to a future deeper scoring exercise because this workshop's second activity is the Cowork lab, not a scoring lab.
 
 ## Add or edit activities
 
 Edit `site/labs.js`. Each activity defines a title, label, and chapters with a stable `id`, title, time, eyebrow, heading, intro, and authored HTML body. The chapter sidebar is generated automatically. Add a corresponding home tile in `site/app.js` when adding an activity.
 
-Keep chapter HTML trusted and maintained by the site author; it is not an untrusted Markdown or HTML upload feature. Interactive inputs and persistence for Activity 1 are wired in `site/app.js`.
+Keep chapter HTML trusted and maintained by the site author; it is not an untrusted Markdown or HTML upload feature. Interactive inputs and persistence for both activities are wired in `site/app.js`. Completion IDs for Activity 1 retain their original chapter IDs for compatibility; other activities use `activityId/chapterId` to keep progress separate. Use unique `data-answer` keys across activities.
 
 All site links and assets are relative or hash-based, so repository-name subpaths on GitHub Pages work without configuration. Google Fonts is an optional external request; system sans-serif fonts provide an offline fallback. No analytics, backend, or external AI calls are used.
 
 ## Branding
 
-The supplied Dynamics 365 finance and operations glass logo is used in the header and as the basis for the browser and Apple touch icons in `site/assets`. The original artwork is unchanged; web variants are resized with transparent padding to preserve its proportions. The light theme uses its purple, lavender, and indigo palette, with shared color tokens in `site/styles.css`. Amber is reserved for warnings and suggested alternative first moves.
+The supplied Dynamics 365 finance and operations glass logo is used in the header and as the basis for the browser and Apple touch icons in `site/assets`. The original artwork is unchanged; web variants are resized with transparent padding to preserve its proportions. The light theme uses its purple, lavender, and indigo palette, with shared color tokens in `site/styles.css`. Amber is reserved for warnings and suggested alternative first moves. Reading and form text uses 16–17px at the default browser font size, with 14px supporting text and 12px compact labels. These sizes use rem units and stay readable on mobile.
 
 ## GitHub Pages
 
