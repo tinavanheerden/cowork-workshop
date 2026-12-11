@@ -60,13 +60,14 @@ export const labs = {
     label: 'Activity 2',
     chapters: [
       { id: 'overview', title: 'Before you begin', time: '1 min read', eyebrow: 'ERP / FINANCE AND OPERATIONS', heading: 'Put your ERP idea to work.', intro: 'Connect Cowork to Finance & Operations, try a simple lookup, then explore the scenario you shaped in Activity 1.', html: `
-        <div class="outcome-card"><span class="small-icon" aria-hidden="true">&#10003;</span><div><h2>Your outcome</h2><p>A working ERP connection and a first set of prompts for your use case.</p></div></div>
-        <h2>Four short steps</h2>
+        <div class="outcome-card"><span class="small-icon" aria-hidden="true">&#10003;</span><div><h2>Your outcome</h2><p>A working ERP connection, prompts for your use case, and a reusable skill tested in a new chat.</p></div></div>
+        <h2>Five short steps</h2>
         <div class="agenda">
           <div><span class="step-badge">01</span><div><h3>Open Cowork</h3><p>Use the web or desktop app and the right account.</p></div></div>
           <div><span class="step-badge">02</span><div><h3>Connect F&O</h3><p>Enable the ERP plugin and choose your environment.</p></div></div>
           <div><span class="step-badge">03</span><div><h3>Try a test prompt</h3><p>Look up open purchase orders.</p></div></div>
           <div><span class="step-badge">04</span><div><h3>Explore your scenario</h3><p>Build and refine prompts from Activity 1.</p></div></div>
+          <div><span class="step-badge">05</span><div><h3>Create and test a skill</h3><p>Turn your process into a reusable skill, then test it in a new chat.</p></div></div>
         </div>
         <aside class="notice"><strong>Before you start</strong> You need Cowork access, a qualifying Dynamics 365 license, and access to a supported F&O environment with the right security roles. Your administrator must have enabled the ERP plugin and configured billing and Copilot Credits. Use workshop or approved test data.</aside>
         <p class="muted">Based on <a class="text-button" href="https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/fin-ops/copilot/use-copilot-cowork-erp" target="_blank" rel="noopener noreferrer">Microsoft Learn: Use Copilot Cowork with Dynamics 365 ERP &#8599;</a></p>` },
@@ -117,6 +118,18 @@ export const labs = {
         <label class="field-label" for="cowork-prompt">Your scenario prompt</label><textarea id="cowork-prompt" data-answer="cowork-prompt" rows="5" placeholder="In [company], look up..."></textarea>
         <label class="field-label" for="cowork-learning">What worked, and what will you refine?</label><textarea id="cowork-learning" data-answer="cowork-learning" rows="3" placeholder="What did you verify? What needs more context, access, or a smaller step?"></textarea>
         <aside class="notice"><strong>Try, check, refine.</strong> Run your prompt in Cowork, compare the result with your intended outcome, and improve one thing. Stay within approved test data and review every proposed write operation.</aside>
+        <p><strong>Keep this Cowork conversation open.</strong> After recording your prompts and notes here, continue to the next chapter. You will turn this existing session into a skill, not start the scenario again.</p>` },
+      { id: 'skill', title: 'Create and test a skill', time: '5 minutes', eyebrow: 'STEP 05 / MAKE IT REUSABLE', heading: 'Turn this session into a reusable skill.', intro: '', html: `
+        <p>Once you have recorded your scenario prompts and notes in the previous chapter, return to that still-open Cowork conversation. Add this follow-up prompt so Cowork can use the steps and refinements already in the session:</p>
+        <blockquote class="notice">Convert the steps that we've worked on into a reusable skill.</blockquote>
+        <p>Read Cowork's response. Check that the skill captures your process, required inputs, expected output, and review steps. Follow any instructions to save or enable the skill before testing it.</p>
+        <h2>Only after creating the skill: test it in a new chat</h2>
+        <ol>
+          <li>With the skill saved and available, start a new chat or task inside the already-open Cowork client to test reuse without the original conversation history.</li>
+          <li>Send the same <strong>scenario prompt</strong> you used in the previous step, not the prompt that creates the skill. <a class="text-button" href="#cowork/scenario">Revisit your scenario prompt &#8594;</a></li>
+          <li>Inspect the response and any skill-use details Cowork shows. Does it use your new skill and follow the process you captured? Compare the result with your expected output and verify ERP facts against F&O.</li>
+        </ol>
+        <aside class="notice"><strong>A similar answer is not proof of skill use.</strong> If skill use is unclear, ask Cowork which skill it used and inspect any available skill-use details. If it did not use the skill, check that it was saved and enabled, refine its description, and retry in another new chat. Keep using approved test data and review proposed changes before approving them.</aside>
         <div class="export-card"><h2>Take your prompts with you.</h2><p>Download your Activity 1 answers and Activity 2 notes together.</p>
         <p>The lab environment won’t be available after the workshop. Before you leave, take notes or screenshots of any results you want to keep.</p>
         <button class="button button-dark" data-export>Download my answers &#8595;</button></div>` },
